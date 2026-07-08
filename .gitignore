@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[codz]
+*$py.class
+.ipynb_checkpoints/
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated figures (reproducible via run_all.py / figures/*.py)
+figures/output/
+
+# JetBrains / PyCharm
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db

@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated article (see preferred-citation)."
+title: "Self-Modulated Dynamics and Energy Gain of a Relativistic Charged Particle in Multi-Cyclotron Magnetic Fields — computational supplement"
+type: software
+version: 1.0.0
+date-released: 2026-07-08
+license: MIT
+# doi below is the archival software DOI. Placeholder — assigned on archiving (Zenodo).
+doi: 10.5281/zenodo.XXXXXXX
+authors:
+  - family-names: Akintsov
+    given-names: N. S.
+    orcid: "https://orcid.org/0000-0002-1040-1292"
+  - family-names: Nevecheria
+    given-names: A. P.
+    orcid: "https://orcid.org/0000-0001-6736-4691"
+  - family-names: Andreev
+    given-names: S. N.
+    orcid: "https://orcid.org/0000-0003-3588-2894"
+  - family-names: Qin
+    given-names: Qing-Hua
+    orcid: "https://orcid.org/0000-0003-0948-784X"
+keywords:
+  - multi-cyclotron frequency
+  - self-modulation
+  - relativistic charged particle
+  - Bessel functions
+  - particle acceleration
+  - plasma physics
+preferred-citation:
+  type: article
+  title: "Self-Modulated Dynamics and Energy Gain of a Relativistic Charged Particle in Multi-Cyclotron Magnetic Fields"
+  year: 2026
+  journal: "IEEE Transactions on Plasma Science"
+  notes: "to appear"
+  authors:
+    - family-names: Akintsov
+      given-names: N. S.
+      orcid: "https://orcid.org/0000-0002-1040-1292"
+    - family-names: Nevecheria
+      given-names: A. P.
+      orcid: "https://orcid.org/0000-0001-6736-4691"
+    - family-names: Andreev
+      given-names: S. N.
+      orcid: "https://orcid.org/0000-0003-3588-2894"
+    - family-names: Qin
+      given-names: Qing-Hua
+      orcid: "https://orcid.org/0000-0003-0948-784X"

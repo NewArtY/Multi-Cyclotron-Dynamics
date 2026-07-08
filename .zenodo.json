@@ -1,0 +1,45 @@
+{
+  "title": "Self-Modulated Dynamics and Energy Gain of a Relativistic Charged Particle in Multi-Cyclotron Magnetic Fields — computational supplement",
+  "description": "Reproducible-computation supplement to the IEEE Transactions on Plasma Science article on the self-modulated relativistic dynamics and energy gain of a charged particle in a multi-cyclotron (harmonically self-modulated) magnetic field. The code reproduces all six figures and every numerical check of the paper, including a genuine ODE integration of the transverse momentum that conserves the invariant |Pi|^2 to ~7e-11 and validates the closed-form cycle-averaged kinetic energy. Running python run_all.py regenerates the figures and prints a 27-check PASS/FAIL verification table.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Akintsov, N. S.",
+      "affiliation": "Nantong University",
+      "orcid": "0000-0002-1040-1292"
+    },
+    {
+      "name": "Nevecheria, A. P.",
+      "affiliation": "Kuban State University",
+      "orcid": "0000-0001-6736-4691"
+    },
+    {
+      "name": "Andreev, S. N.",
+      "affiliation": "Moscow Institute of Physics and Technology",
+      "orcid": "0000-0003-3588-2894"
+    },
+    {
+      "name": "Qin, Qing-Hua",
+      "affiliation": "Shenzhen MSU-BIT University",
+      "orcid": "0000-0003-0948-784X"
+    }
+  ],
+  "keywords": [
+    "multi-cyclotron frequency",
+    "self-modulation",
+    "relativistic charged particle",
+    "Bessel functions",
+    "particle acceleration",
+    "plasma physics"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.0000/ieee-tps-XXXXXXX",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}
