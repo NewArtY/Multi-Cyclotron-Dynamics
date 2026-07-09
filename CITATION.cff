@@ -5,8 +5,8 @@ type: software
 version: 1.0.0
 date-released: 2026-07-08
 license: MIT
-# doi below is the archival software DOI. Placeholder — assigned on archiving (Zenodo).
-doi: 10.5281/zenodo.XXXXXXX
+# archival software DOI (Zenodo concept DOI for this deposit)
+doi: 10.5281/zenodo.21269530
 authors:
   - family-names: Akintsov
     given-names: N. S.

@@ -34,12 +34,5 @@
     "particle acceleration",
     "plasma physics"
   ],
-  "related_identifiers": [
-    {
-      "relation": "isSupplementTo",
-      "identifier": "10.0000/ieee-tps-XXXXXXX",
-      "resource_type": "publication-article",
-      "scheme": "doi"
-    }
-  ]
+  "notes": "Supplement to the article 'Self-Modulated Dynamics and Energy Gain of a Relativistic Charged Particle in Multi-Cyclotron Magnetic Fields', IEEE Transactions on Plasma Science (under review). The article DOI will be added as an isSupplementTo related identifier once assigned."
 }

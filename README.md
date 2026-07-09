@@ -1,10 +1,8 @@
 # Self-Modulated Dynamics and Energy Gain of a Relativistic Charged Particle in Multi-Cyclotron Magnetic Fields — computational supplement
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21269530-blue)](https://doi.org/10.5281/zenodo.21269530)
 
-> **Zenodo DOI: `10.5281/zenodo.XXXXXXX` — TO BE ASSIGNED on archiving.**
-> The badge and link above are placeholders; replace `XXXXXXX` with the concept
-> DOI issued by Zenodo when this repository is deposited.
+> **Zenodo DOI: [`10.5281/zenodo.21269530`](https://doi.org/10.5281/zenodo.21269530)**
 
 ## Scientific summary
 
@@ -180,6 +178,4 @@ file carries a `preferred-citation` entry pointing to the IEEE Transactions on
 Plasma Science paper (to appear).
 
 The archival software DOI is
-[`10.5281/zenodo.XXXXXXX`](https://doi.org/10.5281/zenodo.XXXXXXX)
-— **TO BE ASSIGNED on archiving**; replace `XXXXXXX` with the DOI issued by
-Zenodo once the deposition is published.
+[`10.5281/zenodo.21269530`](https://doi.org/10.5281/zenodo.21269530).
